@@ -4,19 +4,23 @@ main{
     height: 100vh;
     justify-content: center;
     align-items: center;
-  
   }
+
+  body{
+    background-color: #A3B18A;
+  }
+  
   
   .container{
     display: flex;
     flex-direction: column;
-    background: rgb(255,198,0);
+    background: #588157;
     width: 400px;
     height: 600px;
     align-items: center;
     justify-content: space-evenly;
     border-radius: 20px;
-    box-shadow: 0 0 10px black;
+    box-shadow: 0 0 10px #344E41;
   }
   
   .title{
@@ -25,8 +29,11 @@ main{
     align-items: center;
     width: 100%;
     height: 50px;
-    font: bold 2.5rem serif;
-    border-bottom: solid 5px black;
+    font-family: 'crimson text';
+    font-size: 40px;
+    font-weight: 600;
+    color: #344E41;
+    border-bottom: solid 10px #344E41;
     margin-bottom: 20px;
   }
   
@@ -34,32 +41,39 @@ main{
     display: flex;
     width: 300px;
     height: 50px;
+    color: #344E41;
     justify-content: space-between;
     align-items: center;
   }
   .input input {
     width: 200px;
     height: 50px;
-    border-radius: 5px;
+    border-radius: 20px;
     border:none;
     outline: 0;
-    font: bold 1.5rem serif;
+    font-weight: 600;
     text-align: center;
+    background-color: #FFE6A7;
   }
-  
+
   .input label {
-    font: bold 1.5rem serif;
+    font-size: 24px;
+    font-family: 'crimson text';
+    font-weight: 600;
   }
   
   button{
     width: 300px;
-    height: 40px;
-    font: bold 1.2rem serif;
-    background: #000;
-    color: rgb(255,198,0);
-    outline: none;
-    border-radius: 5px;
+    height: 50px;
+    font-size: 24px;
+    font-family: 'crimson text';
+    font-weight: 600;
+    background: #3A5A40;
+    color: #FFE6A7;
+    border-radius: 20px;
     cursor: pointer;
+    border-style: none;
+    box-shadow: 0px 0px 5px #344E41;
   }
   
   .result{
@@ -68,11 +82,12 @@ main{
     align-items: center;
     width: 300px;
     height: 150px;
-    border-radius: 5px;
-    font: italic 1.5rem serif;
-    box-shadow: 0px 0px 10px black;
-    background: #000;
-    color: rgb(255,198,0);
+    border-radius: 20px;
+    font-family: 'crimson text';
+    font-size: 20px;
+    box-shadow: 0px 0px 10px #344E41;
+    background: #3A5A40;
+    color: #A3B18A;
     padding: 20px;
     box-sizing: border-box;
     user-select: none;
